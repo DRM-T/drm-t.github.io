@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects – Tuyet Nguyen</title>
+<meta name="description" content="Tuyet Anh Thi Nguyen — trustworthy machine learning for security: explainable AI and machine unlearning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5FAFF}
+a{color:#2A6FB0;text-decoration:none}a:hover{color:#16395C}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
+@keyframes pop{0%{opacity:0;transform:translateY(14px)}100%{opacity:1;transform:none}}
+@keyframes blink{0%,90%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes tail{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(16deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(42,111,176,.5)}100%{box-shadow:0 0 0 10px rgba(42,111,176,0)}}
+.card{transition:transform .25s ease,box-shadow .25s ease}.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(22,57,92,.14)}
+.card:hover .thumb{transform:scale(1.04)}.thumb{transition:transform .4s ease}
+.navlink{position:relative}.navlink::after{content:'';position:absolute;left:0;bottom:-4px;height:2px;width:0;background:#2A6FB0;transition:width .25s}.navlink:hover::after{width:100%}
+@supports (animation-timeline: view()){.reveal{animation:pop linear both;animation-timeline:view();animation-range:entry 0% cover 20%}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+@media (max-width: 600px){h1{font-size:36px!important}}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1F2937; background: #F5FAFF; min-height: 100vh">
+
+<nav style="background: #E4F1FC">
+<div style="max-width: 1080px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="index.html" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; color: #16395C">Tuyet Nguyen<span style="color: #2A6FB0">.</span></a>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; font-size: 15px; font-weight: 500">
+<a class="navlink" href="index.html#research" style="color: #16395C">Research</a>
+<a class="navlink" href="projects.html" style="color: #2A6FB0; font-weight: 600">Projects</a>
+<a class="navlink" href="index.html#publications" style="color: #16395C">Publications</a>
+<a class="navlink" href="index.html#life" style="color: #16395C">Life</a>
+<a href="cv.pdf" style="background: #16395C; color: #FFFFFF; padding: 11px 20px; border-radius: 999px">Download CV</a>
+</div>
+</div>
+</nav>
+
+<header style="background: #E4F1FC; padding: 32px 24px 56px">
+<div style="max-width: 1080px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 10px; animation: pop .7s ease both">
+<h1 style="margin: 0; font-size: 52px; color: #16395C">Projects</h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #374151; max-width: 600px">Each project has a short page with the question, what I did, what I found, figures and code. Newest first.</p>
+</div>
+<svg aria-hidden="true" width="120" height="96" viewBox="0 0 120 96"><g style="transform-origin: 92px 70px; animation: tail 1.2s ease-in-out infinite"><path d="M92 72 Q 116 66 110 40" stroke="#16395C" stroke-width="7" fill="none" stroke-linecap="round"/></g><path d="M30 90 Q 26 50 56 48 Q 88 48 90 90 Z" fill="#16395C"/><circle cx="58" cy="36" r="22" fill="#16395C"/><path d="M38 26 L40 6 L54 18 Z M62 18 L76 6 L78 26 Z" fill="#16395C"/><g style="transform-origin: 58px 36px; animation: blink 4s infinite"><ellipse cx="50" cy="36" rx="3.5" ry="5" fill="#F7E08B"/><ellipse cx="66" cy="36" rx="3.5" ry="5" fill="#F7E08B"/></g></svg>
+</div>
+</header>
+
+<main style="max-width: 1080px; margin: 0 auto; padding: 48px 24px 80px; display: flex; flex-direction: column; gap: 28px">
+
+<div class="reveal" style="display: flex; align-items: center; gap: 14px"><h2 style="margin: 0; font-size: 30px; color: #16395C">2026</h2><span style="flex: 1; height: 2px; background: #DCEEFB"></span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px">
+
+<article class="card reveal" style="background: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+<a href="hycf.html" style="display: block; overflow: hidden"><div class="thumb" style="width: 100%; aspect-ratio: 16 / 9; background: #BFDDF5; display: flex; align-items: center; justify-content: center; color: #16395C; font-size: 14px; position: relative; overflow: hidden">Graphical abstract<img src="images/hycf-thumb.jpg" alt="Graphical abstract" loading="lazy" onerror="this.remove()" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div></a>
+<div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="display: flex; align-items: center; gap: 6px; background: #DCEEFB; color: #16395C; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px"><span style="width: 6px; height: 6px; border-radius: 50%; background: #2A6FB0; animation: pulse 1.8s infinite"></span>Under review · ICC 2027</span><span style="background: #F5FAFF; color: #374151; font-size: 12px; padding: 4px 10px; border-radius: 999px">XAI · Security</span></div>
+<h3 style="margin: 0; font-size: 20px"><a href="hycf.html" style="color: #16395C">HyCF: feasible counterfactuals for DoH tunnel detectors</a></h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4B5563; flex: 1">Counterfactuals that keep the causal relations between traffic statistics. Exposed detectors relying on a one-byte capture artifact.</p>
+<div style="display: flex; gap: 18px; font-size: 14px; font-weight: 600"><a href="hycf.html">Read more →</a><a href="#code">Code [link]</a></div>
+</div>
+</article>
+
+<article class="card reveal" style="background: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+<a href="projects.html" style="display: block; overflow: hidden"><div class="thumb" style="width: 100%; aspect-ratio: 16 / 9; background: #BFDDF5; display: flex; align-items: center; justify-content: center; color: #16395C; font-size: 14px; position: relative; overflow: hidden">Graphical abstract<img src="images/flowsce-thumb.jpg" alt="Graphical abstract" loading="lazy" onerror="this.remove()" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div></a>
+<div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="background: #DCEEFB; color: #16395C; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px">Under review · ESWA</span><span style="background: #F5FAFF; color: #374151; font-size: 12px; padding: 4px 10px; border-radius: 999px">GNN · XAI · IDS</span></div>
+<h3 style="margin: 0; font-size: 20px"><a href="projects.html" style="color: #16395C">FlowSCE: counterfactuals for graph-based intrusion detection</a></h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4B5563; flex: 1">Traffic as a graph, flows as edges. Readable, verified explanations for 1,499 of 1,500 alerts. Grew out of my bachelor thesis.</p>
+<div style="display: flex; gap: 18px; font-size: 14px; font-weight: 600"><a href="projects.html">Read more →</a><a href="#code">Code [link]</a></div>
+</div>
+</article>
+
+<article class="card reveal" style="background: #16395C; color: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+<div style="width: 100%; aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; background: #1E4E79">
+<svg aria-hidden="true" width="150" height="90" viewBox="0 0 150 90"><g fill="#9CCAF0"><rect x="10" y="20" width="22" height="22" rx="5"/><rect x="38" y="20" width="22" height="22" rx="5"/><rect x="10" y="48" width="22" height="22" rx="5"/><rect x="38" y="48" width="22" height="22" rx="5"/><rect x="66" y="48" width="22" height="22" rx="5" opacity=".35"/></g><rect x="100" y="38" width="40" height="36" rx="8" fill="#F7E08B"/><path d="M108 38 V30 a12 12 0 0 1 24 0 V38" stroke="#F7E08B" stroke-width="5" fill="none"/></svg>
+</div>
+<div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="background: #2A6FB0; color: #FFFFFF; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px">Ongoing · VinUniversity</span><span style="background: #1E4E79; color: #DCEEFB; font-size: 12px; padding: 4px 10px; border-radius: 999px">Privacy · Unlearning</span></div>
+<h3 style="margin: 0; font-size: 20px; color: #FFFFFF">Blind machine unlearning</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #DCEEFB; flex: 1">Removing data from a trained model without revealing that data to the server.</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #9CCAF0">Work in progress</p>
+</div>
+</article>
+
+<article class="card reveal" style="background: #16395C; color: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+<div style="width: 100%; aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; background: #1E4E79">
+<svg aria-hidden="true" width="150" height="90" viewBox="0 0 150 90"><circle cx="30" cy="45" r="14" fill="#9CCAF0"/><circle cx="75" cy="25" r="10" fill="#9CCAF0"/><circle cx="75" cy="65" r="10" fill="#9CCAF0"/><circle cx="120" cy="45" r="14" fill="#F7E08B"/><path d="M44 45 L65 27 M44 45 L65 63 M85 25 L106 43 M85 65 L106 47" stroke="#9CCAF0" stroke-width="3"/></svg>
+</div>
+<div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="background: #2A6FB0; color: #FFFFFF; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px">Ongoing · VinIF</span><span style="background: #1E4E79; color: #DCEEFB; font-size: 12px; padding: 4px 10px; border-radius: 999px">RL · Unlearning</span></div>
+<h3 style="margin: 0; font-size: 20px; color: #FFFFFF">Memory-efficient exact unlearning in RL</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #DCEEFB; flex: 1">Reducing the memory needed to unlearn exactly in reinforcement learning. Mentor: Asst. Prof. Thanh Nguyen-Tang (NJIT).</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #9CCAF0">Work in progress</p>
+</div>
+</article>
+</div>
+
+<div class="reveal" style="display: flex; align-items: center; gap: 14px; padding-top: 16px"><h2 style="margin: 0; font-size: 30px; color: #16395C">2023 – 2025</h2><span style="flex: 1; height: 2px; background: #DCEEFB"></span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px">
+
+<article class="card reveal" style="background: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+<div class="thumb" style="width: 100%; aspect-ratio: 16 / 9; background: #DCEEFB; display: flex; align-items: center; justify-content: center; color: #16395C; font-size: 14px; position: relative; overflow: hidden">Project image<img src="images/soc-thumb.jpg" alt="Project image" loading="lazy" onerror="this.remove()" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="background: #EEF2F7; color: #374151; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px">VinSOC · 2025 – 2026</span><span style="background: #F5FAFF; color: #374151; font-size: 12px; padding: 4px 10px; border-radius: 999px">LLM agents · SOC</span></div>
+<h3 style="margin: 0; font-size: 20px; color: #16395C">AI agents for SOC alert triage</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4B5563; flex: 1">Fine-tuned Qwen-0.6B to detect duplicate alerts and link events across multi-stage attacks; built the labelled dataset.</p>
+<div style="display: flex; gap: 18px; font-size: 14px; font-weight: 600"><a href="projects.html">Read more →</a></div>
+</div>
+</article>
+
+<article class="card reveal" style="background: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+<div class="thumb" style="width: 100%; aspect-ratio: 16 / 9; background: #DCEEFB; display: flex; align-items: center; justify-content: center; color: #16395C; font-size: 14px; position: relative; overflow: hidden">Project image<img src="images/icetc-thumb.jpg" alt="Project image" loading="lazy" onerror="this.remove()" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="background: #EEF2F7; color: #374151; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px">ICETC 2025</span><span style="background: #F5FAFF; color: #374151; font-size: 12px; padding: 4px 10px; border-radius: 999px">LLM · Education</span></div>
+<h3 style="margin: 0; font-size: 20px; color: #16395C">LLMs for Vietnamese K-12 quizzes</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4B5563; flex: 1">My first research project: fine-tuning Qwen2.5-3B on limited data to write multiple-choice questions.</p>
+<div style="display: flex; gap: 18px; font-size: 14px; font-weight: 600"><a href="https://doi.org/10.1109/ICETC66579.2025.11387670">Paper →</a><a href="#code">Code [link]</a></div>
+</div>
+</article>
+
+<article class="card reveal" style="background: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+<div class="thumb" style="width: 100%; aspect-ratio: 16 / 9; background: #DCEEFB; display: flex; align-items: center; justify-content: center; color: #16395C; font-size: 14px; position: relative; overflow: hidden">App screenshot<img src="images/samsung-thumb.jpg" alt="App screenshot" loading="lazy" onerror="this.remove()" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="background: #EEF2F7; color: #374151; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px">Samsung R&amp;D · 2025</span><span style="background: #F5FAFF; color: #374151; font-size: 12px; padding: 4px 10px; border-radius: 999px">Android · Java</span></div>
+<h3 style="margin: 0; font-size: 20px; color: #16395C">Calculator with live currency conversion</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4B5563; flex: 1">Android app (Java, MVVM); top 2 of 10 intern projects for code quality and user experience.</p>
+<div style="display: flex; gap: 18px; font-size: 14px; font-weight: 600"><a href="#code">Code [link]</a></div>
+</div>
+</article>
+</div>
+</main>
+
+<footer style="max-width: 1080px; margin: 0 auto; padding: 0 24px 32px; font-size: 14px; color: #4B5563"><div style="border-top: 2px solid #DCEEFB; padding-top: 20px">© 2026 Tuyet Anh Thi Nguyen · <a href="index.html">Back to home</a></div></footer>
+</div>
+
+</body>
+</html>

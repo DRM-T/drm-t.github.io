@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HyCF – project page</title>
+<meta name="description" content="Tuyet Anh Thi Nguyen — trustworthy machine learning for security: explainable AI and machine unlearning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5FAFF}
+a{color:#2A6FB0;text-decoration:none}a:hover{color:#16395C}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
+@keyframes pop{0%{opacity:0;transform:translateY(14px)}100%{opacity:1;transform:none}}
+@keyframes blink{0%,90%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.lift{transition:transform .25s ease,box-shadow .25s ease}.lift:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(22,57,92,.14)}
+@supports (animation-timeline: view()){.reveal{animation:pop linear both;animation-timeline:view();animation-range:entry 0% cover 20%}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+@media (max-width: 600px){h1{font-size:36px!important}}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1F2937; background: #F5FAFF; min-height: 100vh">
+
+<nav style="background: #E4F1FC">
+<div style="max-width: 880px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="projects.html" style="font-size: 15px; font-weight: 600">← All projects</a>
+<a href="index.html" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #16395C">Tuyet Nguyen<span style="color: #2A6FB0">.</span></a>
+</div>
+</nav>
+
+<header style="background: #E4F1FC; padding: 24px 24px 48px">
+<div style="max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; animation: pop .7s ease both">
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #16395C; color: #FFFFFF; font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 999px">Under review · IEEE ICC 2027</span><span style="background: #FFFFFF; color: #16395C; font-size: 12px; padding: 5px 12px; border-radius: 999px">2026 · VCyber Lab, VinUniversity</span><span style="background: #FFFFFF; color: #16395C; font-size: 12px; padding: 5px 12px; border-radius: 999px">Explainable AI · Network security</span></div>
+<h1 style="margin: 0; font-size: 44px; line-height: 1.12; color: #16395C">HyCF: Feasible Counterfactuals for Auditing DoH Tunnel Detectors</h1>
+<p style="margin: 0; font-size: 16px; color: #374151"><b>Tuyet Anh Thi Nguyen</b>, Dinh Duc Nha Nguyen</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="lift" href="#paper" style="background: #2A6FB0; color: #FFFFFF; padding: 12px 22px; border-radius: 12px; font-weight: 600; font-size: 15px">Preprint [link]</a><a class="lift" href="#code" style="background: #FFFFFF; color: #16395C; padding: 12px 22px; border-radius: 12px; font-weight: 600; font-size: 15px">Code on GitHub [link]</a></div>
+</div>
+</header>
+
+<main style="max-width: 880px; margin: 0 auto; padding: 0 24px 72px; display: flex; flex-direction: column; gap: 48px">
+
+<figure style="margin: -24px 0 0; display: flex; flex-direction: column; gap: 10px">
+<div style="width: 100%; aspect-ratio: 16 / 9; border-radius: 20px; background: #BFDDF5; border: 6px solid #FFFFFF; box-shadow: 0 16px 36px rgba(22,57,92,.14); display: flex; align-items: center; justify-content: center; color: #16395C; font-size: 14px; position: relative; overflow: hidden">Graphical abstract / overview figure<img src="images/hycf-overview.jpg" alt="Graphical abstract / overview figure" loading="lazy" onerror="this.remove()" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<figcaption style="font-size: 14px; color: #4B5563; text-align: center">[Caption: overview of HyCF]</figcaption>
+</figure>
+
+<section class="reveal" style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .08em; color: #2A6FB0">THE QUESTION</p>
+<h2 style="margin: 0; font-size: 28px; color: #16395C">Why does a detector call this traffic a tunnel, and can we trust it?</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #374151">Counterfactual explanations tell us the smallest change that would flip a detector's decision. But traffic statistics depend on each other. A counterfactual that changes one of them and ignores the rest describes traffic that could never exist, so the explanation cannot be trusted.</p>
+</section>
+
+<section class="reveal" style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .08em; color: #2A6FB0">WHAT I DID</p>
+<h2 style="margin: 0; font-size: 28px; color: #16395C">Counterfactuals that respect how traffic works</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #374151">HyCF generates counterfactuals that respect the physical relations between traffic statistics, so each explanation corresponds to realisable traffic.</p>
+<figure style="margin: 8px 0 0; display: flex; flex-direction: column; gap: 10px">
+<div style="width: 100%; aspect-ratio: 2 / 1; border-radius: 16px; background: #DCEEFB; display: flex; align-items: center; justify-content: center; color: #16395C; font-size: 14px; position: relative; overflow: hidden">Method figure<img src="images/hycf-method.jpg" alt="Method figure" loading="lazy" onerror="this.remove()" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<figcaption style="font-size: 14px; color: #4B5563; text-align: center">[Caption: method pipeline]</figcaption>
+</figure>
+</section>
+
+<section class="reveal" style="position: relative; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .08em; color: #2A6FB0">WHAT WE FOUND</p>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #16395C">Share of explanations that are realistic</p>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; font-size: 14px"><span>HyCF</span><b>39 – 99.6%</b></div><div style="height: 14px; background: #DCEEFB; border-radius: 999px; position: relative; overflow: hidden"><div style="position: absolute; left: 39%; width: 60.6%; height: 14px; background: #2A6FB0; border-radius: 999px; transform-origin: left; animation: grow 1.4s ease both"></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; font-size: 14px"><span>Best baseline</span><b>9 – 86%</b></div><div style="height: 14px; background: #DCEEFB; border-radius: 999px; position: relative; overflow: hidden"><div style="position: absolute; left: 9%; width: 77%; height: 14px; background: #9CCAF0; border-radius: 999px; transform-origin: left; animation: grow 1.4s ease both .2s"></div></div></div>
+<p style="margin: 0; font-size: 13px; color: #4B5563">Ranges across the detectors and settings tested.</p>
+</div>
+<div style="position: relative; background: #16395C; color: #FFFFFF; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 8px">
+<svg aria-hidden="true" style="position: absolute; right: 24px; top: -34px" width="70" height="44" viewBox="0 0 70 44"><path d="M10 26 L14 4 L25 18 Z M45 18 L56 4 L60 26 Z" fill="#2A6FB0"/><ellipse cx="35" cy="34" rx="26" ry="18" fill="#2A6FB0"/><g style="transform-origin: 35px 30px; animation: blink 5s infinite"><circle cx="26" cy="30" r="3.5" fill="#FFFFFF"/><circle cx="44" cy="30" r="3.5" fill="#FFFFFF"/></g></svg>
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .08em; color: #9CCAF0">THE SURPRISE</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.6">Near-perfect detectors relied on a <b>one-byte capture artifact</b> and missed <b>more than 93%</b> of unseen tunnel tools. Removing the artifact restored detection.</p>
+</div>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="width: 100%; aspect-ratio: 2 / 1; border-radius: 16px; background: #DCEEFB; display: flex; align-items: center; justify-content: center; color: #16395C; font-size: 14px; position: relative; overflow: hidden">Results figure<img src="images/hycf-results.jpg" alt="Results figure" loading="lazy" onerror="this.remove()" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<figcaption style="font-size: 14px; color: #4B5563; text-align: center">[Caption: results figure]</figcaption>
+</figure>
+</section>
+
+<section class="reveal" style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; background: #E4F1FC; border-radius: 20px; padding: 22px 26px">
+<p style="margin: 0; font-size: 15px; color: #16395C">Next project: <b>FlowSCE</b>, counterfactuals for graph-based intrusion detection</p>
+<a class="lift" href="projects.html" style="background: #16395C; color: #FFFFFF; padding: 11px 20px; border-radius: 999px; font-weight: 600; font-size: 14px">See all projects →</a>
+</section>
+</main>
+</div>
+
+</body>
+</html>
