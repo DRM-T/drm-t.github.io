@@ -32,7 +32,7 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
 .navlink{position:relative}.navlink::after{content:'';position:absolute;left:0;bottom:-4px;height:2px;width:0;background:#2A6FB0;transition:width .25s}.navlink:hover::after{width:100%}
 @supports (animation-timeline: view()){.reveal{animation:pop linear both;animation-timeline:view();animation-range:entry 0% cover 20%}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
-@media (max-width: 600px){h1{font-size:36px!important}}
+@media (max-width: 600px){h1{font-size:34px!important}}
 </style>
 </head>
 <body>
@@ -129,7 +129,7 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
 <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .08em; color: #2A6FB0">CHAPTER 3 · 2025 – 2026 · BACHELOR THESIS → FLOWSCE</p>
 <h3 style="margin: 0; font-size: 26px; color: #16395C">Network traffic is a graph</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #374151">That problem shaped my thesis. I looked at network traffic as a graph: hosts are nodes, and each flow is an edge between two endpoints. A graph neural network flags malicious flows almost perfectly, but <b>why</b>? I answered with counterfactual explanations, the smallest change that would make a flow look benign, and pruned them so a person can read them at a glance.</p>
-<p style="margin: 0; font-size: 15px; color: #16395C; background: #E4F1FC; border-radius: 12px; padding: 10px 14px">Verified explanations for 1,499 of 1,500 alerts · <b>FlowSCE</b>, under review at <i>Expert Systems with Applications</i> · <a href="projects.html">Project page →</a></p>
+<p style="margin: 0; font-size: 15px; color: #16395C; background: #E4F1FC; border-radius: 12px; padding: 10px 14px">Verified explanations for 1,499 of 1,500 alerts · <b>FlowSCE</b>, under review at <i>Expert Systems with Applications</i> · <a href="flowsce.html">Project page →</a> · <a href="https://github.com/uet-dis/FlowSCE">Code</a></p>
 </div>
 <div style="flex: 1 1 260px; max-width: 320px; height: 200px; background: #E4F1FC; border-radius: 24px; display: flex; align-items: center; justify-content: center">
 <svg aria-hidden="true" width="210" height="160" viewBox="0 0 210 160"><g stroke="#7FB6E6" stroke-width="3" stroke-dasharray="6 6" style="animation: dash 1.2s linear infinite"><path d="M40 40 L110 30"/><path d="M110 30 L170 70"/><path d="M40 40 L70 120"/><path d="M70 120 L150 130"/><path d="M110 30 L150 130"/></g><path d="M170 70 L150 130" stroke="#E8A24A" stroke-width="5" stroke-dasharray="8 6" style="animation: dash .8s linear infinite"/><g fill="#16395C"><circle cx="40" cy="40" r="12"/><circle cx="110" cy="30" r="12"/><circle cx="70" cy="120" r="12"/><circle cx="150" cy="130" r="12"/></g><circle cx="170" cy="70" r="14" fill="#E8A24A" style="animation: pulse 1.6s infinite"/></svg>
@@ -144,8 +144,8 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
 <div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
 <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .08em; color: #2A6FB0">CHAPTER 4 · 2026 · VINUNIVERSITY → HYCF</p>
 <h3 style="margin: 0; font-size: 26px; color: #16395C">From correlation to causation</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #374151">Working on those explanations, I saw that traffic features are not causally independent: a counterfactual can change one statistic while ignoring the ones that depend on it, and describe traffic that could never exist. <b>HyCF</b> keeps these causal relations, so every explanation is realisable traffic. It also caught near-perfect detectors relying on a one-byte capture artifact and missing more than 93% of unseen tunnel tools.</p>
-<p style="margin: 0; font-size: 15px; color: #16395C; background: #E4F1FC; border-radius: 12px; padding: 10px 14px">39–99.6% realistic explanations vs 9–86% for the best baseline · under review at <i>IEEE ICC 2027</i> · <a href="hycf.html">Project page →</a></p>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #374151">Working on those explanations, I saw that traffic features are not causally independent: a counterfactual can change one statistic while ignoring the ones that depend on it, and describe traffic that could never exist. <b>HyCF</b> computes counterfactuals through a hybrid model of the flow meter: exact rules verified on the data, plus learned dependencies that carry each change through. Used as a reliability audit, it caught near-perfect detectors hinging on a one-byte packet-length difference and missing more than 93% of flows from three unseen tunnel tools.</p>
+<p style="margin: 0; font-size: 15px; color: #16395C; background: #E4F1FC; border-radius: 12px; padding: 10px 14px">39–99.6% feasible and consistent explanations vs 9–86% for a feasibility-enforcing baseline · under review at <i>IEEE ICC 2027</i> · <a href="hycf.html">Project page →</a></p>
 </div>
 </article>
 
@@ -167,7 +167,7 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
 <svg aria-hidden="true" width="90" height="46" viewBox="0 0 90 46"><path d="M8 40 Q 8 18 34 18 Q 62 18 66 32 Q 74 30 78 38 Q 82 44 70 44 L 14 44 Q 8 44 8 40 Z" fill="#9CCAF0"/><path d="M60 22 L64 12 L70 22 Z M70 24 L78 15 L79 27 Z" fill="#9CCAF0"/><path d="M64 34 Q 68 36 72 34" stroke="#16395C" stroke-width="1.6" fill="none"/><text x="78" y="14" font-family="Caveat" font-size="14" fill="#2A6FB0" style="animation: zz 2.4s infinite">z</text><text x="70" y="8" font-family="Caveat" font-size="11" fill="#2A6FB0" style="animation: zz 2.4s infinite 1.2s">z</text></svg>
 </div>
 <div style="background: #FFFFFF; border-radius: 18px; padding: 8px 26px; display: flex; flex-direction: column">
-<p style="margin: 0; padding: 16px 0; border-bottom: 1px solid #DCEEFB; font-size: 15px; line-height: 1.6"><b>Tuyet Anh Thi Nguyen</b>, Dinh Duc Nha Nguyen. “HyCF: Feasible Counterfactuals for Auditing DoH Tunnel Detectors.” <i>Under review, IEEE ICC 2027.</i></p>
+<p style="margin: 0; padding: 16px 0; border-bottom: 1px solid #DCEEFB; font-size: 15px; line-height: 1.6"><b>Tuyet Anh Thi Nguyen</b>, Dinh Duc Nha Nguyen. “HyCF: Measuring the Reliability Margin of DoH Tunnel Detectors with Feasible Counterfactuals.” <i>Under review, IEEE ICC 2027.</i></p>
 <p style="margin: 0; padding: 16px 0; border-bottom: 1px solid #DCEEFB; font-size: 15px; line-height: 1.6">Hanh Phuong Du, <b>Tuyet Anh Thi Nguyen</b>, Duy Ba Vu, Hoa Ngoc Nguyen. “FlowSCE: Policy-Consistent Counterfactual Reasoning for Graph-Based Network Intrusion Detection.” <i>Under review, Expert Systems with Applications.</i></p>
 <p style="margin: 0; padding: 16px 0; font-size: 15px; line-height: 1.6">Viet Anh Nguyen, T. M. Duc, N. V. Trung, <b>Tuyet Anh Thi Nguyen</b>, P. M. Duc, V. B. Chau. “Towards MCQ Generation to Evaluate K-12 Students: Selecting the Right Modules in Limited Dataset Tuning for LLMs.” <i>ICETC 2025.</i> <a href="https://doi.org/10.1109/ICETC66579.2025.11387670">DOI</a></p>
 </div>

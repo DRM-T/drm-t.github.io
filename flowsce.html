@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlowSCE – project page</title>
+<meta name="description" content="Tuyet Anh Thi Nguyen — trustworthy machine learning for security: explainable AI and machine unlearning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5FAFF}
+a{color:#2A6FB0;text-decoration:none}a:hover{color:#16395C}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
+@keyframes pop{0%{opacity:0;transform:translateY(14px)}100%{opacity:1;transform:none}}
+@keyframes blink{0%,90%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes dash{to{stroke-dashoffset:-24}}
+.lift{transition:transform .25s ease,box-shadow .25s ease}.lift:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(22,57,92,.14)}
+.fig{transition:transform .3s ease}.fig:hover{transform:scale(1.01)}
+@supports (animation-timeline: view()){.reveal{animation:pop linear both;animation-timeline:view();animation-range:entry 0% cover 20%}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+@media (max-width: 600px){h1{font-size:34px!important}}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1F2937; background: #F5FAFF; min-height: 100vh">
+
+<nav style="background: #E4F1FC">
+<div style="max-width: 920px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="projects.html" style="font-size: 15px; font-weight: 600">← All projects</a>
+<a href="index.html" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #16395C">Tuyet Nguyen<span style="color: #2A6FB0">.</span></a>
+</div>
+</nav>
+
+<header style="background: #E4F1FC; padding: 24px 24px 64px">
+<div style="max-width: 920px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; animation: pop .7s ease both">
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #16395C; color: #FFFFFF; font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 999px">Under review · Expert Systems with Applications</span><span style="background: #FFFFFF; color: #16395C; font-size: 12px; padding: 5px 12px; border-radius: 999px">2025 – 2026 · VNU-UET · grew out of my bachelor thesis</span><span style="background: #FFFFFF; color: #16395C; font-size: 12px; padding: 5px 12px; border-radius: 999px">GNN · Explainable AI · Intrusion detection</span></div>
+<h1 style="margin: 0; font-size: 42px; line-height: 1.14; color: #16395C">FlowSCE: Policy-Consistent Counterfactual Reasoning for Graph-Based Network Intrusion Detection</h1>
+<p style="margin: 0; font-size: 16px; color: #374151">Hanh Phuong Du, <b>Tuyet Anh Thi Nguyen</b>, Duy Ba Vu, Hoa Ngoc Nguyen · VNU University of Engineering and Technology</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="lift" href="https://github.com/uet-dis/FlowSCE" style="background: #2A6FB0; color: #FFFFFF; padding: 12px 22px; border-radius: 12px; font-weight: 600; font-size: 15px">Code on GitHub</a><a class="lift" href="#paper" style="background: #FFFFFF; color: #16395C; padding: 12px 22px; border-radius: 12px; font-weight: 600; font-size: 15px">Preprint [link]</a></div>
+</div>
+</header>
+
+<main style="max-width: 920px; margin: 0 auto; padding: 0 24px 72px; display: flex; flex-direction: column; gap: 56px">
+
+<section style="margin-top: -36px; background: #16395C; color: #FFFFFF; border-radius: 22px; padding: 26px 30px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 16px 36px rgba(22,57,92,.18)">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .08em; color: #9CCAF0">IN ONE PARAGRAPH</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.65">A graph-based detector reads each flow together with the hosts at its two ends, and those host summaries are computed from the flows themselves. So when an explanation changes a flow, the host context changes too. FlowSCE makes counterfactual explanations <b>rebuild that context exactly</b>, so an explanation never reports a flip the real detector would not make.</p>
+</section>
+
+<figure class="reveal" style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div class="fig" style="background: #FFFFFF; border-radius: 20px; padding: 16px; box-shadow: 0 6px 20px rgba(22,57,92,.08)"><img src="images/flowsce-overview.jpg" alt="Overview of the FlowSCE framework" style="display: block; width: 100%; height: auto"></div>
+<figcaption style="font-size: 14px; line-height: 1.55; color: #4B5563">Overview. (A) A graph builder turns flows into host context, and the detector fuses flow evidence with that context. (B) FlowSCE searches for a flow change, rebuilds the dependent hosts under the same policy, and checks every candidate with the same frozen detector before returning it.</figcaption>
+</figure>
+
+<section class="reveal" style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .08em; color: #2A6FB0">WHERE IT STARTED · MY BACHELOR THESIS</p>
+<h2 style="margin: 0; font-size: 28px; color: #16395C">Network traffic is a graph</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #374151">In my thesis, hosts are nodes and every flow is a directed edge between two endpoints. A graph attention model, EdgeGAT, classifies each edge while giving the flow's own features priority over the context; it reached an F1-score of up to 99.81% on CIC-IDS2018, DoHBrw-2020 and UNSW-NB15. To explain an alert, I generated counterfactuals and added a <b>greedy pruning</b> step that keeps only the changes the decision really depends on.</p>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div class="fig" style="background: #FFFFFF; border-radius: 20px; padding: 16px"><img src="images/flowsce-pipeline.jpg" alt="Thesis pipeline: raw data, graph construction, EdgeGAT, edge classification, counterfactual explanations" style="display: block; width: 100%; height: auto"></div>
+<figcaption style="font-size: 14px; line-height: 1.55; color: #4B5563">Thesis pipeline: raw traffic → graph construction → EdgeGAT → edge classification → counterfactual explanations.</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div class="fig" style="background: #FFFFFF; border-radius: 20px; padding: 16px"><img src="images/flowsce-pruned.jpg" alt="A counterfactual before and after pruning: 20 changed features become 3" style="display: block; width: 100%; height: auto; border-radius: 10px"></div>
+<figcaption style="font-size: 14px; line-height: 1.55; color: #4B5563">Pruning in action: the raw counterfactual changes 20 features; after pruning, 3 changes still flip the alert to benign.</figcaption>
+</figure>
+</section>
+
+<section class="reveal" style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .08em; color: #2A6FB0">THE PROBLEM</p>
+<h2 style="margin: 0; font-size: 28px; color: #16395C">Stale context gives false flips</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #374151">If an explanation edits a flow but keeps the host summaries frozen, it is asking a detector state that can never occur. The label may flip on paper and not after the graph is rebuilt. Freezing the dependency gradients also misleads the search itself.</p>
+</section>
+
+<section class="reveal" style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .08em; color: #2A6FB0">WHAT WE DID</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div class="lift" style="background: #FFFFFF; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px; color: #16395C">Exact policy lift</h3><p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4B5563">Every flow change is lifted exactly to the hosts it touches, under the same graph-construction policy the detector was trained with.</p></div>
+<div class="lift" style="background: #FFFFFF; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px; color: #16395C">Total gradient</h3><p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4B5563">The search follows the gradient through the host context as well, plus a bound on how wrong a frozen-context score can be.</p></div>
+<div class="lift" style="background: #FFFFFF; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px; color: #16395C">Verify, restore, refine</h3><p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4B5563">Search, restoration and refinement share one reconstructed oracle, so each returned explanation is checked and kept as small as possible.</p></div>
+</div>
+</section>
+
+<section class="reveal" style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .08em; color: #2A6FB0">WHAT WE FOUND</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px">
+<div class="lift" style="background: #16395C; color: #FFFFFF; border-radius: 18px; padding: 20px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">1,499 / 1,500</p><p style="margin: 4px 0 0; font-size: 14px; color: #DCEEFB">alerts received a verified, policy-consistent counterfactual</p></div>
+<div class="lift" style="background: #FFFFFF; border-radius: 18px; padding: 20px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: #16395C">19 → 7</p><p style="margin: 4px 0 0; font-size: 14px; color: #4B5563">median changed features after one restoration pass (CIC; 20 → 10 DoH, 14 → 5 UNSW)</p></div>
+<div class="lift" style="background: #FFFFFF; border-radius: 18px; padding: 20px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: #16395C">13.8%</p><p style="margin: 4px 0 0; font-size: 14px; color: #4B5563">of stale-context "flips" fail once the graph is rebuilt, in the most strongly coupled windows</p></div>
+<div class="lift" style="background: #FFFFFF; border-radius: 18px; padding: 20px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: #16395C">93.2% vs 80.0%</p><p style="margin: 4px 0 0; font-size: 14px; color: #4B5563">search success with vs without context gradients (UNSW, 1-second windows)</p></div>
+</div>
+<p style="margin: 0; font-size: 14px; color: #4B5563">Detectors: GAT and GraphSAGE, macro-F1 99.26–99.99% over five seeds on CIC-IDS2018, DoHBrw-2020 and UNSW-NB15.</p>
+</section>
+
+<section class="reveal" style="position: relative; background: #FFFFFF; border-radius: 22px; padding: 26px 28px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" style="position: absolute; right: 26px; top: -34px" width="70" height="44" viewBox="0 0 70 44"><path d="M10 26 L14 4 L25 18 Z M45 18 L56 4 L60 26 Z" fill="#16395C"/><ellipse cx="35" cy="34" rx="26" ry="18" fill="#16395C"/><g style="transform-origin: 35px 30px; animation: blink 5s infinite"><circle cx="26" cy="30" r="3.5" fill="#F7E08B"/><circle cx="44" cy="30" r="3.5" fill="#F7E08B"/></g></svg>
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .08em; color: #2A6FB0">HONEST LIMITS, AND WHAT CAME NEXT</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #374151">A cheaper adapted minimizer reaches similar sparsity at lower cost, so FlowSCE's contribution is validity, not speed. And on DoH traffic, <b>35.4%</b> of the counterfactuals broke a rate relation (rate = bytes / duration) that nothing in the pipeline enforced. Explanations can be graph-consistent and still describe impossible traffic. That gap is what <a href="hycf.html"><b>HyCF</b></a> set out to close.</p>
+</section>
+
+<section class="reveal" style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; background: #E4F1FC; border-radius: 20px; padding: 22px 26px">
+<p style="margin: 0; font-size: 15px; color: #16395C">Next: <b>HyCF</b>, feasible counterfactuals and a one-byte surprise</p>
+<a class="lift" href="hycf.html" style="background: #16395C; color: #FFFFFF; padding: 11px 20px; border-radius: 999px; font-weight: 600; font-size: 14px">Read HyCF →</a>
+</section>
+</main>
+</div>
+
+</body>
+</html>
